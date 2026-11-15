@@ -1,0 +1,46 @@
+.input {
+  display: block;
+  width: 100%;
+  padding: 18px 24px;
+  font: inherit;
+  font-size: 20px;
+  color: #374151;
+  border: 1px solid #d1d5db;
+  border-radius: 12px;
+  height: 110px;
+}
+
+.nameInput {
+  display: block;
+  width: 100%;
+  padding: 18px 24px;
+  font: inherit;
+  font-size: 20px;
+  color: #374151;
+  border: 1px solid #d1d5db;
+  border-radius: 12px;
+  margin-bottom: 16px;
+}
+
+.input:focus,
+.nameInput:focus {
+  outline: none;
+  border-color: #059669;
+}
+
+.button {
+  margin-top: 28px;
+  padding: 18px 48px;
+  font: inherit;
+  font-size: 22px;
+  font-weight: 700;
+  color: #fff;
+  background: #16a34a;
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.button:hover {
+  background: #15803d;
+}
