@@ -1,0 +1,57 @@
+.form {
+    max-width: 420px;
+}
+
+.label {
+    display: block;
+    margin-bottom: 20px;
+    font-size: 18px;
+    font-weight: 600;
+    color: #1f2937;
+}
+
+.input {
+    display: block;
+    width: 100%;
+    margin-top: 6px;
+    padding: 14px 18px;
+    font: inherit;
+    font-size: 18px;
+    font-weight: 400;
+    color: #374151;
+    border: 1px solid #d1d5db;
+    border-radius: 12px;
+}
+
+.input:focus {
+    outline: none;
+    border-color: #059669;
+}
+
+.error {
+    margin: 0 0 16px;
+    font-size: 16px;
+    color: #b91c1c;
+}
+
+.button {
+    padding: 14px 40px;
+    font: inherit;
+    font-size: 20px;
+    font-weight: 700;
+    color: #fff;
+    background: #16a34a;
+    border: none;
+    border-radius: 999px;
+    cursor: pointer;
+}
+
+.button:hover {
+    background: #15803d;
+}
+
+.hint {
+    margin: 20px 0 0;
+    font-size: 16px;
+    color: #6b7280;
+}
