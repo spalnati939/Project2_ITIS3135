@@ -1,0 +1,98 @@
+.page {
+    max-width: 960px;
+    margin: 0 auto;
+}
+
+.hero {
+    padding: 48px 16px;
+    text-align: center;
+    color: #fff;
+    background: linear-gradient(90deg, #22c55e, #059669 70%, #065f46);
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+
+.heading {
+    margin: 0 0 12px;
+    font-size: 32px;
+    font-weight: 800;
+}
+
+.tagline {
+    margin: 0 0 28px;
+    font-size: 18px;
+}
+
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+}
+
+.buttons a {
+    padding: 14px 32px;
+    font-size: 18px;
+    font-weight: 700;
+    text-decoration: none;
+    border-radius: 999px;
+}
+
+.buttons a:first-child {
+    color: #065f46;
+    background: #fff;
+}
+
+.buttons a:first-child:hover {
+    background: #d1fae5;
+}
+
+.buttons a:nth-child(2) {
+    color: #fff;
+    border: 2px solid #fff;
+}
+
+.buttons a:nth-child(2):hover {
+    background: #059669;
+}
+
+.features {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    margin-top: 40px;
+}
+
+.feature {
+    flex: 1 1 220px;
+    padding: 24px;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+
+.feature h3 {
+    margin: 0 0 8px;
+    font-size: 22px;
+    color: #1f2937;
+}
+
+.feature p {
+    margin: 0;
+    font-size: 18px;
+    color: #4b5563;
+}
+
+@media screen and (min-width: 600px) {
+    .hero {
+        padding: 80px 32px;
+    }
+
+    .heading {
+        font-size: 48px;
+    }
+
+    .tagline {
+        font-size: 22px;
+    }
+}

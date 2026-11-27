@@ -5,7 +5,7 @@ export function AuthProvider({ children }) {
     const [user, setUser] = useState(null)
 
     const login = (username, password) => {
-        if (username === 'admin' && password === 'password123') {
+        if (username === 'user' && password === 'abcdef') {
             setUser({ username })
             return true
         }
