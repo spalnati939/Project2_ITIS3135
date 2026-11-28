@@ -1,11 +1,14 @@
 import { useEffect, useState } from 'react'
-import { useParams } from 'react-router'
+import { Link, useParams } from 'react-router'
 import axios from 'axios'
+import { useAuth } from '../../contet/useAuth'
 import formStyles from '../CommentForm/CommentForm.module.css'
 import listStyles from '../CommentList/CommentList.module.css'
 
+
 function Comments() {
   const params = useParams()
+  const { user } = useAuth()
   const [comment, setComment] = useState({
     name: '',
     content: '',
@@ -33,23 +36,28 @@ function Comments() {
   return (
     <div>
       <h3 className={listStyles.title}>comment</h3>
-      <form onSubmit={postComment}>
-        <input
-          className={formStyles.nameInput}
-          placeholder="Name"
-          value={comment.name}
-          onChange={(e) => setComment({ ...comment, name: e.target.value })}
-        />
-        <textarea
-          className={formStyles.input}
-          placeholder="Comment"
-          value={comment.content}
-          onChange={(e) => setComment({ ...comment, content: e.target.value })}
-        />
-        <button className={formStyles.button} type="submit">
-          Submit
-        </button>
-      </form>
+      {user ? (
+        <form onSubmit={postComment}>
+          <input
+            className={formStyles.nameInput}
+            placeholder="Name"
+            value={comment.name}
+            onChange={(e) => setComment({ ...comment, name: e.target.value })}
+          />
+          <textarea
+            className={formStyles.input}
+            placeholder="Comment"
+            value={comment.content}
+            onChange={(e) => setComment({ ...comment, content: e.target.value })}
+          />
+          <button className={formStyles.button} type="submit">
+            Submit
+          </button>
+        </form>
+      ) : (
+        <p>
+          please <Link to="/login">login</Link> to comment</p>
+      )}
       {commentList.length === 0 ? (
         <p>no coments yet. comment first</p>
       ) : (
