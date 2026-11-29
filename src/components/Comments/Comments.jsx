@@ -22,13 +22,13 @@ function Comments() {
   }, [])
   const postComment = (e) => {
     e.preventDefault()
-    if (comment.name === '' || comment.content === '') {
-      console.error('Name and comment cannot be empty')
+    if (comment.content === '') {
+      console.error('comment cannot be empty')
       return
     }
     axios
       .post(`https://jsonplaceholder.typicode.com/posts/${params.post_id}/comments`, {
-        name: comment.name,
+        name: user.username,
         body: comment.content,
       })
       .then((res) => setCommentList([...commentList, res.data]))
