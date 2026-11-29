@@ -38,12 +38,6 @@ function Comments() {
       <h3 className={listStyles.title}>comment</h3>
       {user ? (
         <form onSubmit={postComment}>
-          <input
-            className={formStyles.nameInput}
-            placeholder="Name"
-            value={comment.name}
-            onChange={(e) => setComment({ ...comment, name: e.target.value })}
-          />
           <textarea
             className={formStyles.input}
             placeholder="Comment"
